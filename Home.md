@@ -100,40 +100,4 @@ Criterios de aceptación:
 
 4.3. Árbol de priorización de atributos de calidad
 
-                ATRIBUTOS CRÍTICOS (Nivel 1)
-├── Confiabilidad de Datos
-│   ├── Integridad transaccional
-│   ├── Consistencia de inventario
-│   └── Backup y recuperación
-├── Rendimiento en Operaciones Críticas
-│   ├── Tiempo de respuesta ventas < 3s
-│   ├── Actualización en tiempo real inventario
-│   └── Cálculo inmediato de totales
-└── Disponibilidad
-    ├── 99% uptime horario comercial
-    └── Tolerancia a fallos de red
-
-
-ATRIBUTOS IMPORTANTES (Nivel 2)
-├── Escalabilidad
-│   ├── Arquitectura modular
-│   ├── Base de datos escalable
-│   └── Separación frontend/backend
-├── Mantenibilidad
-│   ├── Código bien documentado
-│   ├── Configuraciones externalizadas
-│   └── Logs detallados
-└── Portabilidad
-    ├── Multiplataforma
-    ├── Dependencias mínimas
-    └── Instalación sencilla
-
-
-ATRIBUTOS DESEABLES (Nivel 3)
-├── Seguridad Avanzada
-│   ├── Roles y permisos
-│   └── Auditoría completa
-└── Interoperabilidad
-    ├── APIs para integración futura
-    └── Formatos estándar de exportaciónPrimera entrega del proyecto
-	
+<img width="189" height="646" alt="image" src="https://github.com/user-attachments/assets/5f1e8b77-b3ed-4082-b29f-23ebebc7da19" />
